@@ -5,35 +5,97 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="NS | Cyber Portfolio - Projects, Skills and Contact" />
   <title>NS Cyber Portfolio</title>
   <link rel="stylesheet" href="style.css" />
 </head>
+
 <body>
 
 <header>
   <h2>NS | Cyber Portfolio</h2>
   <nav>
-    <a href="#projects">Projects</a>
-    <a href="#skills">Skills</a>
-    <a href="contact.html">Contact</a>
+    <a href="#hero">Home</a>
+    <a href="about.html">About</a>
+    <a href="projects.html">Projects</a>
+    <a href="resume.html">Resume</a>
+    <a class="external" href="contact.html">Contact</a>
   </nav>
 </header>
 
-<section class="hero" id="hero">
+<main>
+  <section class="hero" id="hero">
+    <h1>Hi, I'm Nathanial</h1>
+    <p class="lead">I build secure systems, automate workflows, and build tools to make operations safer and faster.</p>
+    <div>
+      <button class="btn btn-primary" data-scroll="#projects">View Projects</button>
+      <button class="btn btn-outline" data-scroll="#contact">Get in Touch</button>
+    </div>
+  </section>
 
-<section id="skills">
-  <h2>Technical Skills</h2>
-  <div class="skills">
-    <div class="skill">Networking</div>
-    <div class="skill">Linux</div>
-    <div class="skill">Python</div>
-    <div class="skill">Security Tools</div>
-    <div class="skill">Web Dev</div>
-    <div class="skill">Sys Admin</div>
-    <div class="skill">SIEM</div>
-    <div class="skill">Pen Testing</div>
-  </div>
-</section>
+  <section id="about">
+    <h2>About</h2>
+    <p>I'm a cybersecurity and systems-focused engineer with experience in networking, Linux, and automation. I enjoy learning new tools and sharing projects that make infrastructure more reliable and secure.</p>
+    <a href="about.html" class="link-arrow">Learn more about me →</a>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <article class="card">
+        <h3>Network Security Automation</h3>
+        <p>Automated network monitoring and alerting system to detect anomalous traffic patterns and security threats.</p>
+        <p><small>Tech: Python · Linux · Automation</small></p>
+      </article>
+      <article class="card">
+        <h3>Linux Hardening Framework</h3>
+        <p>Comprehensive hardening framework that automates security baseline configuration across Linux distributions.</p>
+        <p><small>Tech: Bash · Linux · Security · DevOps</small></p>
+      </article>
+      <article class="card">
+        <h3>Web Application Security Scanner</h3>
+        <p>Custom security scanner to identify common vulnerabilities with automated reporting and remediation guidance.</p>
+        <p><small>Tech: Python · Web Security · Pen Testing</small></p>
+      </article>
+    </div>
+    <div style="text-align: center; margin-top: 30px;">
+      <a href="projects.html" class="btn btn-outline">View All Projects</a>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Technical Skills</h2>
+    <div class="skills">
+      <div class="skill">Networking</div>
+      <div class="skill">Linux</div>
+      <div class="skill">Python</div>
+      <div class="skill">Security Tools</div>
+      <div class="skill">Web Dev</div>
+      <div class="skill">Sys Admin</div>
+      <div class="skill">SIEM</div>
+      <div class="skill">Pen Testing</div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2>Contact</h2>
+    <p>If you'd like to get in touch, send a message below or use the separate contact page.</p>
+    <form id="contact-form" class="contact-form" novalidate>
+      <label for="name">Name</label>
+      <input id="name" name="name" type="text" required />
+
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" required />
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="5" required></textarea>
+
+      <button type="submit" class="btn btn-primary">Send Message</button>
+      <div id="form-status" class="form-status" aria-live="polite"></div>
+    </form>
+  </section>
+
+</main>
 
 <footer>
   © 2026 Nathanial Smyser
